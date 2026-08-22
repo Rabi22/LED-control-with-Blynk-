@@ -26,6 +26,7 @@ This project is ideal for:
 - ESP32 practice projects
 - Home automation basics
 - Blynk cloud integration
+- Hybrid ESP32 practice projects
 
 ---
 
